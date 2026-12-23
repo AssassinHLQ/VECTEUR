@@ -1,0 +1,6 @@
+{
+  "name": "模度 · VECTEUR",
+  "description": "柯布西耶极简建筑风格的9:16竖屏三渲二向量箭头解谜探索游戏。通过固定摇杆万向操控箭头，收集模度棱镜增长拖尾，以几何轨迹解开建筑空间谜题。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
